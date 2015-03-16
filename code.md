@@ -8,6 +8,7 @@
 **Gitter/IRC**: debugger22<br/>
 **GitHub**: debugger22<br/>
 **Blog**: http://blog.sudhanshumishra.in<br/>
+
 ---
 
 ###Background Work and Programming Skills
@@ -40,6 +41,7 @@ I like `itertools` because of its magical functions which are written to handle 
 From a developer point of view I love the object oriented hierarchy of SymPy. This really helps the developers in extending SymPy.
 
 I've been using git and GitHub for more than two years and I think that I've mastered the basics.
+
 ---
 
 ## Contributions to sympy
