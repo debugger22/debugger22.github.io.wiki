@@ -8,6 +8,7 @@
 **Gitter/IRC**: debugger22<br/>
 **GitHub**: debugger22<br/>
 **Blog**: http://blog.sudhanshumishra.in<br/>
+---
 
 ###Background Work and Programming Skills
 
@@ -20,7 +21,7 @@ I use Ubuntu in general. I keep switching the desktop environment for mixed reas
 Following are some of the open source projects that I created using Python:
 * [BinPy](https://github.com/BinPy/BinPy) For electronics computation and simulation. It is a library to provide a base to develop circuit based applications and educational software on top of it. We were a mentoring organization under the umbrella of PSF in GSoC'14 which was mentored by my college seniors.
 
-* [Jarvis](https://github.com/IEEE-BITSG/Jarvis) A small attempt to clone Jarvis like system using Google's STT and TTS. *It doesn't work now deprecated because Google deprecated its free speech engines. :(*
+* [Jarvis](https://github.com/IEEE-BITSG/Jarvis) A small attempt to clone Jarvis like system using Google's STT and TTS. *It doesn't work now because Google deprecated its free speech engine. :(*
 
 * [Sentiment Analyzer](https://github.com/debugger22/sentiment-analyzer) A sentiment analyzer especially for tweets.
 
@@ -32,6 +33,13 @@ I've also deployed two Android apps on Google Play which I created with my frien
 
 [Here's](http://www.sudhanshumishra.in/assets/resume.pdf) my resume which tells some other work that I've done in the past.
 
+Python has very shallow learning curve. I like it mainly because it is an interpreted language which gives you freedom to do so much things dynamically. I've used IPython notebooks to give lectures while teaching Python to fellow students in my college. Since I started programming as a web developer, I used `django` all the time which made me familiar with Python in the beginning.
 
+I like `itertools` because of its magical functions which are written to handle iteration based algorithms. They are fast and use memory efficiently.
+
+From a developer point of view I love the object oriented hierarchy of SymPy. This really helps the developers in extending SymPy.
+
+I've been using git and GitHub for more than two years and I think that I've mastered the basics.
+---
 
 ## Contributions to sympy
