@@ -13,9 +13,7 @@
 
 ###Background Work and Programming Skills
 
-I am a third year undergraduate student of Information Systems at BITS Pilani, India. I've been contributing to SymPy for over an year and was accepted as a student in GSoC'14.
-
-A few of my other projects can be seen at https://github.com/debugger22.
+I am a third year undergraduate student of Information Systems at BITS Pilani, India. I've been contributing to SymPy for over an year and was accepted as a student in GSoC'14. The basic version was shipped in the latest release. It's not fully complete though. I'll try to improve it in future.
 
 I use Ubuntu in general. I keep switching the desktop environment for mixed reasons. I use Sublime Text for development and vim/nano when in an SSH session. I'm also well versed with IntelliJ IDEA as I've been working on Android apps for quite some time.
 
@@ -32,6 +30,7 @@ I've also deployed two Android apps on Google Play which I created with my frien
 
 * [Potential](https://play.google.com/store/apps/details?id=com.paranoidgems.potential) It's a web based application which syncs battery, wifi and bluetooth across all your devices. It also offers some remote control features. We've used Java for Android and JavaScript for backend.
 
+Some of my other projects that I did for my courses can be seen [here](https://github.com/debugger22?tab=repositories).
 [Here's](http://www.sudhanshumishra.in/assets/resume.pdf) my resume which tells some other work that I've done in the past.
 
 Python has very shallow learning curve. I like it mainly because it is an interpreted language which gives you freedom to do so much things dynamically. I've used IPython notebooks to give lectures while teaching Python to fellow students in my college. Since I started programming as a web developer, I used `django` all the time which made me familiar with Python in the beginning.
@@ -43,5 +42,7 @@ From a developer point of view I love the object oriented hierarchy of SymPy. Th
 I've been using git and GitHub for more than two years and I think that I've mastered the basics.
 
 ---
+
+
 
 ## Contributions to sympy
