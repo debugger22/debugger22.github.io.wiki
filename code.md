@@ -19,7 +19,9 @@ I use Ubuntu in general. I keep switching the desktop environment for mixed reas
 
 Following are some of the open source projects that I created using Python:
 * [BinPy](https://github.com/BinPy/BinPy) For electronics computation and simulation. It is a library to provide a base to develop circuit based applications and educational software on top of it. We were a mentoring organization under the umbrella of PSF in GSoC'14 which was mentored by my college seniors.
-* [Jarvis](https://github.com/IEEE-BITSG/Jarvis) A small attempt to clone Jarvis like system using Google's STT and TTS. *This is now deprecated as Google deprecated its free speech engines. :(*
+
+* [Jarvis](https://github.com/IEEE-BITSG/Jarvis) A small attempt to clone Jarvis like system using Google's STT and TTS. *It doesn't work now deprecated because Google deprecated its free speech engines. :(*
+
 * [Sentiment Analyzer](https://github.com/debugger22/sentiment-analyzer) A sentiment analyzer especially for tweets.
 
 I've also deployed two Android apps on Google Play which I created with my friends.
