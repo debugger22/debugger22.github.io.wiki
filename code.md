@@ -43,6 +43,16 @@ I've been using git and GitHub for more than two years and I think that I've mas
 
 ---
 
+### The Project
+
+This project aims to pick up the work started by [Aaron](https://github.com/asmeurer) of replacing old assumption system with new assumption system. Although this is a lot of work and might not complete in the summer, we can replace as much we can. Since it will change the API, I think it's good to ship it before 1.0.
+
+I saw this project on ideas page and I find it necessary and challenging. I also have a lot of things for the headstart which have already been done by Aaron. For e.g. [#2508](https://github.com/sympy/sympy/pull/2508) and [#7925](https://github.com/sympy/sympy/pull/7925)
+
+I've done basic engineering courses on Mathematics(Maths I, Maths II and Maths III). Few more courses that are suited for the project: Discrete Mathematics in Computer Science, Data Structures and Algorithms, Software Engineering, Software Testing.
+
+I'll be devoting my full time during the summer. As of now I've nothing planned for the summer.
+In my last GSoC project I learnt that It's very difficult to stick to the proposed timeline. This generally happens because of some dependencies or design issues. Anyway, I've proposed a tentative timeline for this one too. This, at least, helps in keeping tab on how much you are lagging.
 
 
-## Contributions to sympy
+### Contributions to sympy
