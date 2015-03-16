@@ -33,11 +33,11 @@ I've also deployed two Android apps on Google Play which I created with my frien
 Some of my other projects that I did for my courses can be seen [here](https://github.com/debugger22?tab=repositories).
 [Here's](http://www.sudhanshumishra.in/assets/resume.pdf) my resume which tells some other work that I've done in the past.
 
-Python has very shallow learning curve. I like it mainly because it is an interpreted language which gives you freedom to do so much things dynamically. I've used IPython notebooks to give lectures while teaching Python to fellow students in my college. Since I started programming as a web developer, I used `django` all the time which made me familiar with Python in the beginning.
+Python has very shallow learning curve. I like it mainly because it is an interpreted language which gives you freedom to do so much things dynamically. Prototyping anything in Python is very easy and requires less man-work than any other programming language. I've used IPython notebooks to give lectures while teaching Python to fellow students in my college. Since I started programming as a web developer, I used `django` all the time which made me familiar with Python in the beginning.
 
 I like `itertools` because of its magical functions which are written to handle iteration based algorithms. They are fast and use memory efficiently.
 
-From a developer point of view I love the object oriented hierarchy of SymPy. This really helps the developers in extending SymPy.
+From a developer point of view I love the object oriented hierarchy of SymPy. This really helps the developers in extending SymPy. As a user I like the feature which shows steps of integration on sympy gamma.
 
 I've been using git and GitHub for more than two years and I think that I've mastered the basics.
 
@@ -49,10 +49,11 @@ This project aims to pick up the work started by [Aaron](https://github.com/asme
 
 I saw this project on ideas page and I find it necessary and challenging. I also have a lot of things for the headstart which have already been done by Aaron. For e.g. [#2508](https://github.com/sympy/sympy/pull/2508) and [#7925](https://github.com/sympy/sympy/pull/7925)
 
-I've done basic engineering courses on Mathematics(Maths I, Maths II and Maths III). Few more courses that are suited for the project: Discrete Mathematics in Computer Science, Data Structures and Algorithms, Software Engineering, Software Testing.
+I've done basic engineering courses on Mathematics. Few more courses that are best suited for the project: Discrete Mathematics in Computer Science, Data Structures and Algorithms, Software Engineering and Software Testing.
 
 I'll be devoting my full time during the summer. As of now I've nothing planned for the summer.
 In my last GSoC project I learnt that It's very difficult to stick to the proposed timeline. This generally happens because of some dependencies or design issues. Anyway, I've proposed a tentative timeline for this one too. This, at least, helps in keeping tab on how much you are lagging.
 
 
 ### Contributions to sympy
+
