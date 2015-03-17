@@ -2,11 +2,8 @@
 
 ## Table of contents
 
-|   	|        |
-|---	|---     |
-|   	|        |
-|   	|        |
-|   	|        |
+* [Basic information](#basic-information)
+* [Background work and programming skills](#background-work-and-programming-skills)
 
 ## Basic Information
 
@@ -19,7 +16,7 @@
 
 ---
 
-###Background Work and Programming Skills
+### Background Work and Programming Skills
 
 I am a third year undergraduate student of Information Systems at BITS Pilani, India. I've been contributing to SymPy for over an year and was accepted as a student in GSoC'14. The basic version was shipped in the latest release. It's not fully complete though. I'll try to improve it in future.
 
