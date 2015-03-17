@@ -26,7 +26,7 @@
 
 ### Background Work and Programming Skills
 
-I am a third year undergraduate student of Information Systems at BITS Pilani, India. I've been contributing to SymPy for over an year and was accepted as a student in GSoC'14. The basic version was shipped in the latest release. It's not fully complete though. I'll try to improve it in future.
+I am a third year undergraduate student of Information Systems at BITS Pilani, India. I've been contributing to SymPy for over an year and was accepted as a student in GSoC'14. The basic version of my project was shipped in the latest release. It's not fully complete though. I'll try to improve it in future.
 
 I use Ubuntu in general. I keep switching the desktop environment for mixed reasons. I use Sublime Text for development and vim/nano when in an SSH session. I'm also well versed with IntelliJ IDEA as I've been working on Android apps for quite some time.
 
