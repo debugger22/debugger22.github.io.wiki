@@ -28,7 +28,7 @@
 
 I am a third year undergraduate student of Information Systems at BITS Pilani, India. I've been contributing to SymPy for over an year and was accepted as a student in GSoC'14. The basic version of my project was shipped in the latest release. It's not fully complete though. I'll try to improve it in future.
 
-I use Ubuntu in general. I keep switching the desktop environment for mixed reasons. I use Sublime Text for development and vim/nano when in an SSH session. I'm also well versed with IntelliJ IDEA as I've been working on Android apps for quite some time.
+I use Ubuntu in general. I keep switching the desktop environment for mixed reasons. I use Sublime Text for development and vim/nano for SSH sessions. I'm also well versed with IntelliJ IDEA as I've been working on Android apps for quite some time.
 
 Following are some of the open source projects that I created using Python:
 * [BinPy](https://github.com/BinPy/BinPy) For electronics computation and simulation. It is a library to provide a base to develop circuit based applications and educational software on top of it. We were a mentoring organization under the umbrella of PSF in GSoC'14 which was mentored by my college seniors.
