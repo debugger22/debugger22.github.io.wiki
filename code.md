@@ -4,8 +4,8 @@
 
 * [Basic Information](#basic-information)
 * [Background Work and Programming Skills](#background-work-and-programming-skills)
-* [The Project](#the-project)
 * [Contributions to SymPy](#contributions-to-sympy)
+* [The Project](#the-project)
 * [Execution](#execution)
 * [Timeline](#timeline)
 * [Notes](#notes)
@@ -85,6 +85,16 @@ For example:
 >>> ask(Q.integer(n))
 True
 ```
+
+---
+
+### Timeline
+
+#### Community Bonding Period
+
+As I'm already a SymPy developer I'll not waste time reading SymPy sources or learning how to use git. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period.
+
+
 
 ---
 
