@@ -73,9 +73,24 @@ For example:
 True
 ```
 
+---
+
+### Notes
+
+* The timeline is tentative. From my experiences things can change in a very small period of time. For example some bug comes up which has to be fixed before anything more can be done.
+
+* I have no commitment during summer which means I'm free to work completely on my project.
+
+* I am enthusiastic about seeing my work getting used by people. If by any chance my work doesn't get merged in the master by the end of the summer, I would work towards merging it beyond the summer.
+
+---
+
 ### References
 
 * Contradictory facts about infinities in the new assumptions https://github.com/sympy/sympy/issues/5976
 * Documenting new assumptions https://github.com/sympy/sympy/pull/2538
 * Assumptions handlers https://github.com/sympy/sympy/wiki/assumptions_handlers
 * Migrate from old assumptions to new assumptions https://github.com/sympy/sympy/issues/6730
+* FOL https://github.com/sympy/sympy/pull/7608
+* A plan for the assumptions https://groups.google.com/forum/#!searchin/sympy/assumptions/sympy/wlXB4jngnW0/8G5QNz3Kf0EJ
+* 
