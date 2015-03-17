@@ -2,8 +2,16 @@
 
 ## Table of contents
 
-* [Basic information](#basic-information)
-* [Background work and programming skills](#background-work-and-programming-skills)
+* [Basic Information](#basic-information)
+* [Background Work and Programming Skills](#background-work-and-programming-skills)
+* [The Project](#the-project)
+* [Contributions to SymPy](#contributions-to-sympy)
+* [Execution](#execution)
+* [Timeline](#timeline)
+* [Notes](#notes)
+* [References](#references)
+
+---
 
 ## Basic Information
 
