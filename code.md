@@ -3,11 +3,11 @@
 ## Table of contents
 
 * [Basic Information](#basic-information)
-* [Background Work and Programming Skills](#background-work-and-programming-skills)
 * [Contributions to SymPy](#contributions-to-sympy)
 * [The Project](#the-project)
 * [Execution](#execution)
 * [Timeline](#timeline)
+* [Background Work and Programming Skills](#background-work-and-programming-skills)
 * [Notes](#notes)
 * [References](#references)
 
