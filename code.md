@@ -3,8 +3,8 @@
 ## Table of contents
 
 * [Basic Information](#basic-information)
-* [Contributions to SymPy](#contributions-to-sympy)
 * [The Project](#the-project)
+* [Contributions to SymPy](#contributions-to-sympy)
 * [Execution](#execution)
 * [Timeline](#timeline)
 * [Background Work and Programming Skills](#background-work-and-programming-skills)
