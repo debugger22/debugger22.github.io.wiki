@@ -30,11 +30,6 @@ This project aims to pick up the work started by [Aaron](https://github.com/asme
 
 I saw this project on ideas page and I find it necessary and challenging. I also have a lot of things for the headstart which have already been done by Aaron. For e.g. [#2508](https://github.com/sympy/sympy/pull/2508) and [#7925](https://github.com/sympy/sympy/pull/7925)
 
-I've done basic engineering courses on Mathematics. Few more courses that are best suited for the project: Discrete Mathematics in Computer Science, Data Structures and Algorithms, Logic in Computer Science, Principles of Programming Language, Software Engineering and Software Testing.
-
-I'll be devoting my full time during the summer. As of now I've nothing planned for the summer.
-In my last GSoC project I learnt that It's very difficult to stick to the proposed timeline. This generally happens because of some dependencies or design issues. Anyway, I've proposed a tentative timeline for this one too. This, at least, helps in keeping tab on how much you are lagging.
-
 ---
 
 ### Contributions to SymPy
@@ -69,6 +64,18 @@ As I'm already a SymPy developer I'll not waste time reading SymPy sources or le
 I am a third year undergraduate student of Information Systems at BITS Pilani, India. I've been contributing to SymPy for over an year and was accepted as a student in GSoC'14. The basic version of my project was shipped in the latest release. It's not fully complete though. I'll try to improve it in future.
 
 I use Ubuntu in general. I keep switching the desktop environment for mixed reasons. I use Sublime Text for development and vim/nano for SSH sessions. I'm also well versed with IntelliJ IDEA as I've been working on Android apps for quite some time.
+
+I've done basic engineering courses on Mathematics. Few more courses that are best suited for the project:
+
+    * Logic in Computer Science
+    * Data Structures and Algorithms
+    * Principles of Programming Language
+    * Discrete Mathematics in Computer Science
+    * Software Engineering
+    * Software Testing.
+
+I'll be devoting my full time during the summer. As of now I've nothing planned for the summer.
+In my last GSoC project I learnt that It's very difficult to stick to the proposed timeline. This generally happens because of some dependencies or design issues. Anyway, I've proposed a tentative timeline for this one too. This, at least, helps in keeping tab on how much you are lagging.
 
 Following are some of the open source projects that I created using Python:
 * [BinPy](https://github.com/BinPy/BinPy) For electronics computation and simulation. It is a library to provide a base to develop circuit based applications and educational software on top of it. We were a mentoring organization under the umbrella of PSF in GSoC'14 which was mentored by my college seniors.
