@@ -3,8 +3,8 @@
 ## Table of contents
 
 * [Basic Information](#basic-information)
-* [The Project](#the-project)
 * [Contributions to SymPy](#contributions-to-sympy)
+* [The Project](#the-project)
 * [Execution](#execution)
 * [Timeline](#timeline)
 * [Background Work and Programming Skills](#background-work-and-programming-skills)
@@ -24,17 +24,17 @@
 
 ---
 
+### Contributions to SymPy
+
+I've created 53 pull requests out of which 41 have been merged. You can see all of them [here](https://github.com/sympy/sympy/pulls?q=is%3Apr+author%3Adebugger22+is%3Aclosed).
+
+---
+
 ### The Project
 
 This project aims to pick up the work started by [Aaron](https://github.com/asmeurer) of replacing old assumption system with the new one. Although this is a lot of work and might not complete in the summer, we can replace as much we can. Since it will change the API, I think it's good to ship it before 1.0.
 
 I saw this project on ideas page and I find it necessary and challenging. I also have a lot of things for the headstart which have already been done by Aaron. For e.g. [#2508](https://github.com/sympy/sympy/pull/2508) and [#7925](https://github.com/sympy/sympy/pull/7925)
-
----
-
-### Contributions to SymPy
-
-I've created 53 pull requests out of which 41 have been merged. You can see all of them [here](https://github.com/sympy/sympy/pulls?q=is%3Apr+author%3Adebugger22+is%3Aclosed).
 
 ---
 
