@@ -74,6 +74,8 @@ I've done basic engineering courses on Mathematics. Few more courses that are be
     * Software Engineering
     * Software Testing.
 
+Other than these I've also done courses like Operating system, compilers, etc. but I believe they are not related.
+
 I'll be devoting my full time during the summer. As of now I've nothing planned for the summer.
 In my last GSoC project I learnt that It's very difficult to stick to the proposed timeline. This generally happens because of some dependencies or design issues. Anyway, I've proposed a tentative timeline for this one too. This, at least, helps in keeping tab on how much you are lagging.
 
