@@ -60,7 +60,7 @@ From my past experiences I can say that things can change in a very small period
 
 ##### Community Bonding Period
 
-As I'm already a SymPy developer I'll not waste time reading SymPy source. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period.
+As I'm already a SymPy developer I'll not waste time leaning basic things about SymPy. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period.
 
 
 ---
