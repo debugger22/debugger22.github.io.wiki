@@ -120,10 +120,9 @@ I've been using git and GitHub for more than two years and I think that I've mas
 
 ### References
 
-* Contradictory facts about infinities in the new assumptions https://github.com/sympy/sympy/issues/5976
-* Documenting new assumptions https://github.com/sympy/sympy/pull/2538
-* Assumptions handlers https://github.com/sympy/sympy/wiki/assumptions_handlers
-* Migrate from old assumptions to new assumptions https://github.com/sympy/sympy/issues/6730
-* FOL https://github.com/sympy/sympy/pull/7608
 * A plan for the assumptions https://groups.google.com/forum/#!searchin/sympy/assumptions/sympy/wlXB4jngnW0/8G5QNz3Kf0EJ
-* 
+* Migrate from old assumptions to new assumptions https://github.com/sympy/sympy/issues/6730
+* Assumptions handlers https://github.com/sympy/sympy/wiki/assumptions_handlers
+* Documenting new assumptions https://github.com/sympy/sympy/pull/2538
+* FOL https://github.com/sympy/sympy/pull/7608
+* Contradictory facts about infinities in the new assumptions https://github.com/sympy/sympy/issues/5976
