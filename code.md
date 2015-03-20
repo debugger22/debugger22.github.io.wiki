@@ -95,7 +95,7 @@ I've also deployed two Android apps on Google Play which I created with my frien
 
 * [Lenx](http://www.lenxapp.com) It simulates long exposure photography on Android. It uses OpenCV for that purpose. We've also used Google's RenderScript and C++ to boost performance.
 
-* [Potential](https://play.google.com/store/apps/details?id=com.paranoidgems.potential) It's a web based application which syncs battery, wifi and bluetooth across all your devices. It also offers some remote control features. We've used Java for Android and JavaScript for backend.
+* [Potential](https://play.google.com/store/apps/details?id=com.paranoidgems.potential) It's a web based application which syncs battery, wifi and bluetooth across all your devices. We've used Java for Android and JavaScript for backend.
 
 Some of my other projects that I did for my courses can be seen [here](https://github.com/debugger22?tab=repositories).
 
