@@ -80,7 +80,7 @@ I've done basic engineering courses on Mathematics. Few more courses that are be
     * Software Engineering
     * Software Testing.
 
-Other than these I've also done courses like Operating systems, compilers, etc. but I believe they are not related.
+Other than these I've also done courses like Operating systems, compilers, etc.
 
 I'll be devoting my full time during the summer. As of now I've nothing planned for the summer.
 
