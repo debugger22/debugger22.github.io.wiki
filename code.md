@@ -32,7 +32,7 @@ I've created 53 pull requests out of which 41 have been merged. You can see all 
 
 ### The Project
 
-This project aims to pick up the work started by [Aaron](https://github.com/asmeurer) of replacing old assumption system with the new one. Although this is a lot of work and might not complete in the summer, we can replace as much we can. Since it will change the API, I think it's good to ship it before 1.0.
+This project aims to pick up the work started by [Aaron](https://github.com/asmeurer) of replacing old assumption system with the new one. Although this is a lot of work and might not complete in the summer, I'll be working on it as long as it takes to complete. Since it will change the API, I think it's good to ship it before 1.0.
 
 I saw this project on ideas page and I find it necessary and challenging. I also have a lot of things for the headstart which have already been done by Aaron. For e.g. [#2508](https://github.com/sympy/sympy/pull/2508) and [#7925](https://github.com/sympy/sympy/pull/7925)
 
@@ -49,13 +49,19 @@ For example:
 True
 ```
 
+
+
 ---
 
 ### Timeline
 
+From my past experiences I can say that things can change in a very small period of time. For example, some bug comes up which has to be fixed before anything more can be done. However, I'll propose a tentative timeline for this one too after discussing the plan of execution with my mentor. This, at least, helps in keeping tab on how much you are lagging.
+
+
 ##### Community Bonding Period
 
 As I'm already a SymPy developer I'll not waste time reading SymPy sources or learning how to use git. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period.
+
 
 ---
 
@@ -74,10 +80,9 @@ I've done basic engineering courses on Mathematics. Few more courses that are be
     * Software Engineering
     * Software Testing.
 
-Other than these I've also done courses like Operating system, compilers, etc. but I believe they are not related.
+Other than these I've also done courses like Operating systems, compilers, etc. but I believe they are not related.
 
 I'll be devoting my full time during the summer. As of now I've nothing planned for the summer.
-In my last GSoC project I learnt that It's very difficult to stick to the proposed timeline. This generally happens because of some dependencies or design issues. Anyway, I've proposed a tentative timeline for this one too. This, at least, helps in keeping tab on how much you are lagging.
 
 Following are some of the open source projects that I created using Python:
 * [BinPy](https://github.com/BinPy/BinPy) For electronics computation and simulation. It is a library to provide a base to develop circuit based applications and educational software on top of it. We were a mentoring organization under the umbrella of PSF in GSoC'14 which was mentored by my college seniors.
@@ -93,7 +98,6 @@ I've also deployed two Android apps on Google Play which I created with my frien
 * [Potential](https://play.google.com/store/apps/details?id=com.paranoidgems.potential) It's a web based application which syncs battery, wifi and bluetooth across all your devices. It also offers some remote control features. We've used Java for Android and JavaScript for backend.
 
 Some of my other projects that I did for my courses can be seen [here](https://github.com/debugger22?tab=repositories).
-[Here's](http://www.sudhanshumishra.in/assets/resume.pdf) my resume which tells some other work that I've done in the past.
 
 Python has very shallow learning curve. I like it mainly because it is an interpreted language which gives you freedom to do so much things dynamically. Prototyping anything in Python is very easy and requires less man-work than any other programming language. I've used IPython notebooks to give lectures while teaching Python to fellow students in my college. Since I started programming as a web developer, I used `django` all the time which made me familiar with Python in the beginning.
 
@@ -107,8 +111,6 @@ I've been using git and GitHub for more than two years and I think that I've mas
 
 
 ### Notes
-
-* The timeline is tentative. From my experiences things can change in a very small period of time. For example some bug comes up which has to be fixed before anything more can be done.
 
 * I have no commitment during summer which means I'm free to work completely on my project.
 
