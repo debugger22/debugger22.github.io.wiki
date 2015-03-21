@@ -1,5 +1,3 @@
-# GSoC 2015 Application Sudhanshu Mishra: Assumptions
-
 ## Table of contents
 
 * [Basic Information](#basic-information)
@@ -19,7 +17,7 @@
 **Email**: mrsud94@gmail.com<br/>
 **University**: BITS Pilani, India<br/>
 **Gitter/IRC**: debugger22<br/>
-**GitHub**: debugger22<br/>
+**GitHub**: [debugger22](http://github.com/debugger22)<br/>
 **Blog**: http://blog.sudhanshumishra.in<br/>
 
 ---
@@ -36,6 +34,10 @@ This project aims to pick up the work started by [Aaron](https://github.com/asme
 
 I saw this project on ideas page and I find it necessary and challenging. I also have a lot of things for the headstart which have already been done by Aaron. For e.g. [#2508](https://github.com/sympy/sympy/pull/2508) and [#7925](https://github.com/sympy/sympy/pull/7925)
 
+[Here's](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) the link to the topic on mailing list.
+
+**TODO**
+
 ---
 
 ### Execution
@@ -49,7 +51,7 @@ For example:
 True
 ```
 
-
+**TODO**
 
 ---
 
@@ -62,6 +64,7 @@ From my past experiences I can say that things can change in a very small period
 
 As I'm already a SymPy developer I'll not waste time learning basic things about SymPy. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period.
 
+**TODO**
 
 ---
 
