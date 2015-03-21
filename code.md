@@ -19,7 +19,7 @@
 **Gitter/IRC**: debugger22<br/>
 **GitHub**: [debugger22](http://github.com/debugger22)<br/>
 **Blog**: http://blog.sudhanshumishra.in<br/>
-**Timezone**: IST<br/>
+**Timezone**: IST (UTC +5:30)<br/>
 **RSS Feed**: http://blog.sudhanshumishra.in/feeds/posts/default/-/sympy<br/>
 
 ---
