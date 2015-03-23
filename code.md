@@ -49,7 +49,7 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
 
 ### Execution
 
-* Identify inconsistencies between old and new assumptions and eliminate them by having a consensus over them mainly by discussing on the mailing list. See ref. [6] and [7] for instance.
+* Identify inconsistencies between old and new assumptions and eliminate them by having a consensus over them mainly by discussing on the mailing list. See ref. [6] and [7] for instance. This won't be as easy as it sounds. The effect of these changes will break the code wherever they have been used. We'll have to make changes at all those places including the test suite.
 
 
 * Making new assumptions read old assumptions.
@@ -63,7 +63,7 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
 
 * Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made. 
 
-* Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. This is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
+* Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. Perhaps, this is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
 
 * Once the new assumption is ready to handle things, start modifying the codebase so that `expr.is_*` syntax calls the new assumptions.
 
