@@ -129,7 +129,7 @@ I've been using git and GitHub for more than two years and I think that I've mas
 
 ### Notes
 
-* Some part of this proposal has been taken directly from [Aaron's post](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) on the mailing list.
+* Some part of this proposal has been taken directly from [Aaron's post](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) on the mailing list as I agree with them.
 
 * I have no commitment during summer which means I'm free to work completely on my project.
 
