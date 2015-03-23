@@ -38,7 +38,7 @@ I saw this project on ideas page and I find it necessary and challenging. I also
 
 [Here's](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) the link to the topic on mailing list.
 
-After reading a bit about various implementations of new assumptions, it's evident that the handler system won't scale. ATM, it's best to go with `sathandlers`(#2508). Since this implementation is slow, it has to be modified. To overcome this Aaron suggested a tiered handler system. Handlers are fast and on the other hand SAT solvers are powerful but slow. We should have a system which should start from handlers and eventually go for SAT solver.(You can read ref. [1] to read more on why handlers are not enough).
+After reading a bit about various implementations of new assumptions, it's evident that the handler system won't scale. ATM, it's best to go with `sathandlers`(#2508). Since this implementation is slow, it has to be modified. To overcome this Aaron suggested a tiered handler system. Handlers are fast and on the other hand SAT solvers are powerful but slow. We should have a system which should start from handlers and eventually go for SAT solver.(You can read ref. [1] to know more about why handlers are not enough).
 
 
 **TODO**
