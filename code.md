@@ -38,7 +38,9 @@ I saw this project on ideas page and I find it necessary and challenging. I also
 
 [Here's](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) the link to the topic on mailing list.
 
-After reading a bit about various implementations of new assumptions, it's evident that the handler system won't scale. ATM, it's best to go with `sathandlers`(#2508). One major drawback with `satask` is that this implementation is slow and it has to be modified. To overcome this, Aaron suggested a tiered handler system. Handlers are fast but on the other hand SAT solvers are powerful and slow. We should have a system which should start from handlers and eventually go till SAT solver. You can read ref. [1] to know more about why handlers are not enough.
+After reading a bit about various implementations of new assumptions, it's evident that the handler system won't scale. ATM, it's best to go with `sathandlers`(#2508). One major drawback with `satask` is that this implementation is slow and it has to be modified.
+
+To overcome this, Aaron suggested a tiered handler system. Handlers are fast but on the other hand SAT solvers are powerful and slow. We should have a system which should start from handlers and eventually go till SAT solver. You can read ref. [1] to know more about why handlers are not enough.
 
 
 **TODO**
@@ -58,6 +60,8 @@ After reading a bit about various implementations of new assumptions, it's evide
     >>> ask(Q.integer(n))
     True
     ```
+
+* Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made. 
 
 * Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. This is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
 
