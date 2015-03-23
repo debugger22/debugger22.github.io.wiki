@@ -122,7 +122,7 @@ I've been using git and GitHub for more than two years and I think that I've mas
 
 ### Notes
 
-* Some part of this proposal is taken directly from [Aaron's post](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) on the mailing list.
+* Some part of this proposal has been taken directly from [Aaron's post](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) on the mailing list.
 
 * I have no commitment during summer which means I'm free to work completely on my project.
 
@@ -132,9 +132,9 @@ I've been using git and GitHub for more than two years and I think that I've mas
 
 ### References
 
-* A plan for the assumptions https://groups.google.com/forum/#!searchin/sympy/assumptions/sympy/wlXB4jngnW0/8G5QNz3Kf0EJ
-* Migrate from old assumptions to new assumptions https://github.com/sympy/sympy/issues/6730
-* Assumptions handlers https://github.com/sympy/sympy/wiki/assumptions_handlers
-* Documenting new assumptions https://github.com/sympy/sympy/pull/2538
-* FOL https://github.com/sympy/sympy/pull/7608
-* Contradictory facts about infinities in the new assumptions https://github.com/sympy/sympy/issues/5976
+* [GSoC 15: Improving Assumptions](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4)
+* [A plan for the assumptions](https://groups.google.com/forum/#!msg/sympy/wlXB4jngnW0/8G5QNz3Kf0EJ)
+* [Migrate from old assumptions to new assumptions](https://github.com/sympy/sympy/issues/6730)
+* [Assumptions handlers](https://github.com/sympy/sympy/wiki/assumptions_handlers)
+* [Documenting new assumptions](https://github.com/sympy/sympy/pull/2538)
+* [Contradictory facts about infinities in the new assumptions](https://github.com/sympy/sympy/issues/5976)
