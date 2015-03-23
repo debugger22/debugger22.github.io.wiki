@@ -38,7 +38,7 @@ I saw this project on ideas page and I find it necessary and challenging. I also
 
 [Here's](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) the link to the topic on mailing list.
 
-After reading a bit about the new assumptions, it's evident that the handler system won't scale. ATM it's best to go with `sathandlers`(#2508).
+After reading a bit about various implementations of new assumptions, it's evident that the handler system won't scale. ATM, it's best to go with `sathandlers`(#2508).
 
 **TODO**
 
@@ -50,15 +50,12 @@ After reading a bit about the new assumptions, it's evident that the handler sys
 
 * Making new assumptions read old assumptions.
 
-
-
 For example:
 ```
 >>> n = Symbol('n', integer=True)
 >>> ask(Q.integer(n))
 True
 ```
-
 
 
 **TODO**
