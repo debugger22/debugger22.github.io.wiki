@@ -47,7 +47,7 @@ After reading a bit about various implementations of new assumptions, it's evide
 
 ### Execution
 
-* Identify inconsistencies between old and new assumptions and eliminate them by having a consensus over them mainly by discussing on the mailing list. See ref. [6], [7] for examples.
+* Identify inconsistencies between old and new assumptions and eliminate them by having a consensus over them mainly by discussing on the mailing list. See ref. [6], [7] for instance.
 
 * Making new assumptions read old assumptions.
 
