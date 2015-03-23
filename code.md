@@ -47,7 +47,7 @@ After reading a bit about various implementations of new assumptions, it's evide
 
 ### Execution
 
-* Identify inconsistencies between old and new assumptions and eliminate them by having a consensus over them mainly by discussing on the mailing list. See ref [6] for example.
+* Identify inconsistencies between old and new assumptions and eliminate them by having a consensus over them mainly by discussing on the mailing list. See ref. [6], [7] for examples.
 
 * Making new assumptions read old assumptions.
 
@@ -59,7 +59,6 @@ True
 ```
 
 * Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. This is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
-
 
 * Once the new assumption is ready to handle things, start modifying the codebase so that `expr.is_*` syntax calls the new assumptions.
 
@@ -150,3 +149,5 @@ I've been using git and GitHub for more than two years and I think that I've mas
 [5]. [Documenting new assumptions](https://github.com/sympy/sympy/pull/2538)
 
 [6]. [Contradictory facts about infinities in the new assumptions](https://github.com/sympy/sympy/issues/5976)
+
+[7]. [S.Zero.is_imaginary should be True](https://github.com/sympy/sympy/issues/7649)
