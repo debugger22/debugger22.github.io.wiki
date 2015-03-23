@@ -56,6 +56,8 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
 
   This won't be as easy as it sounds. The effect of these changes will break the code wherever they have been used. We'll have to make changes at all those places including the test suite.
 
+  Considering the pace at which decisions are taken in open source communities, I'll also be working on other aspects of my project along with this.
+
 
 * Making new assumptions read old assumptions.
 
