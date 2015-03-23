@@ -38,13 +38,19 @@ I saw this project on ideas page and I find it necessary and challenging. I also
 
 [Here's](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) the link to the topic on mailing list.
 
+After reading a bit about the new assumptions, it's evident that the handler system won't scale. ATM it's best to go with `sathandlers`(#2508).
+
 **TODO**
 
 ---
 
 ### Execution
 
-I'll start with making new assumptions read old assumptions.
+* Identify inconsistencies between old and new assumptions and eliminate them by having a consensus over them mainly by discussing on the mailing list.
+
+* Making new assumptions read old assumptions.
+
+
 
 For example:
 ```
@@ -52,6 +58,8 @@ For example:
 >>> ask(Q.integer(n))
 True
 ```
+
+
 
 **TODO**
 
