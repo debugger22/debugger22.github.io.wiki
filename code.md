@@ -40,7 +40,7 @@ I saw this project on ideas page and I find it necessary and challenging. I also
 
 After reading a bit about various implementations of new assumptions, it's evident that the handler system won't scale. ATM, it's best to go with `sathandlers`(#2508). One major drawback with `satask` is that this implementation is slow and it has to be modified.
 
-To overcome this, Aaron suggested a tiered handler system. Handlers are fast but on the other hand SAT solvers are powerful and slow. We should have a system which should start from handlers and eventually go till SAT solver. You can read ref. [1] to know more about why handlers are not sufficient.
+To overcome this, Aaron suggested a tiered handler system. Handlers are fast but on the other hand SAT solvers are powerful but unfortunately slow. We should have a system which should start from handlers and eventually go to SAT solver till it finds the answer. You can read ref. [1] to know more about why handlers are not sufficient.
 
 
 **TODO**
@@ -60,6 +60,7 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
     >>> ask(Q.integer(n))
     True
     ```
+  This can be done by storing the assumptions in `global_assumptions` so that it becomes available to the new assumptions.
 
 * Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made. 
 
