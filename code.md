@@ -132,14 +132,14 @@ I've been using git and GitHub for more than two years and I think that I've mas
 
 ### References
 
-1. [GSoC 15: Improving Assumptions](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4)
+[1]. [GSoC 15: Improving Assumptions](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4)
 
-2. [A plan for the assumptions](https://groups.google.com/forum/#!msg/sympy/wlXB4jngnW0/8G5QNz3Kf0EJ)
+[2]. [A plan for the assumptions](https://groups.google.com/forum/#!msg/sympy/wlXB4jngnW0/8G5QNz3Kf0EJ)
 
-3. [Migrate from old assumptions to new assumptions](https://github.com/sympy/sympy/issues/6730)
+[3]. [Migrate from old assumptions to new assumptions](https://github.com/sympy/sympy/issues/6730)
 
-4. [Assumptions handlers](https://github.com/sympy/sympy/wiki/assumptions_handlers)
+[4]. [Assumptions handlers](https://github.com/sympy/sympy/wiki/assumptions_handlers)
 
-5. [Documenting new assumptions](https://github.com/sympy/sympy/pull/2538)
+[5]. [Documenting new assumptions](https://github.com/sympy/sympy/pull/2538)
 
-6. [Contradictory facts about infinities in the new assumptions](https://github.com/sympy/sympy/issues/5976)
+[6]. [Contradictory facts about infinities in the new assumptions](https://github.com/sympy/sympy/issues/5976)
