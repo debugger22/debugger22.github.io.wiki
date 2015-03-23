@@ -47,16 +47,17 @@ After reading a bit about various implementations of new assumptions, it's evide
 
 ### Execution
 
-* Identify inconsistencies between old and new assumptions and eliminate them by having a consensus over them mainly by discussing on the mailing list. See ref. [6], [7] for instance.
+* Identify inconsistencies between old and new assumptions and eliminate them by having a consensus over them mainly by discussing on the mailing list. See ref. [6] and [7] for instance.
+
 
 * Making new assumptions read old assumptions.
 
-For example:
-```
->>> n = Symbol('n', integer=True)
->>> ask(Q.integer(n))
-True
-```
+    For example:
+    ```
+    >>> n = Symbol('n', integer=True)
+    >>> ask(Q.integer(n))
+    True
+    ```
 
 * Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. This is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
 
@@ -94,7 +95,7 @@ I've done basic engineering courses on Mathematics. Few more courses that are be
     * Principles of Programming Language
     * Discrete Mathematics in Computer Science
     * Software Engineering
-    * Software Testing.
+    * Software Testing
 
 Other than these I've also done courses like Operating systems, compilers, etc.
 
