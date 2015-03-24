@@ -34,7 +34,7 @@ I've created 53 pull requests out of which 41 have been merged. You can see all 
 
 This project aims to pick up the work started by [Aaron](https://github.com/asmeurer) of replacing old assumption system with the new one. Although this is a lot of work and might not complete in the summer, I'll be working on it as long as it takes to complete. Since it will change the API, I think it's good to ship it before 1.0.
 
-I saw this project on ideas page and I find it necessary and challenging. I also have a lot of things for the headstart which have already been done by Aaron. For e.g. [#2508](https://github.com/sympy/sympy/pull/2508) and [#7925](https://github.com/sympy/sympy/pull/7925)
+I saw this project on ideas page and I find it necessary and challenging. I also have a lot of things for the headstart which have already been done by Aaron. For e.g. ref. [8] and ref. [9].
 
 [Here's](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) the link to the topic on mailing list.
 
@@ -161,3 +161,7 @@ I've been using git and GitHub for more than two years and I think that I've mas
 [6]. [Contradictory facts about infinities in the new assumptions](https://github.com/sympy/sympy/issues/5976)
 
 [7]. [S.Zero.is_imaginary should be True](https://github.com/sympy/sympy/issues/7649)
+
+[8]. [Proof of concept for the new assumptions](https://github.com/sympy/sympy/pull/2508)
+
+[9]. [Proof of concept: new assumptions check old assumptions for Symbol](https://github.com/sympy/sympy/pull/7925)
