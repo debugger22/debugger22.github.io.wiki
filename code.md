@@ -70,11 +70,7 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
 
 * Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. Perhaps, this is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
 
-* Once the new assumption is ready to handle things, start modifying the codebase so that `expr.is_*` syntax calls the new assumptions.
-
 * Once both assumption systems are consistent, replacing old assumptions with new assumptions would be just find and replace. Though easy, one should move forward keeping an eye on the performance and make the new assumptions better at places.
-
-**TODO**
 
 ---
 
@@ -87,7 +83,6 @@ From my past experiences I can say that things can change in a very small period
 
 As I'm already a SymPy developer I'll not waste time learning basic things about SymPy. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period.
 
-**TODO**
 
 ---
 
