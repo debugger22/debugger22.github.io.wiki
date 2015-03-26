@@ -13,8 +13,9 @@
 
 ## Basic Information
 
-**Name**: Sudhanshu Mishra<br/>
-**Email**: mrsud94@gmail.com<br/>
+* **Name**: Sudhanshu Mishra
+* **Email**: mrsud94@gmail.com
+
 **University**: BITS Pilani, India<br/>
 **Gitter/IRC**: debugger22<br/>
 **GitHub**: [debugger22](http://github.com/debugger22)<br/>
