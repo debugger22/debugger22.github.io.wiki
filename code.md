@@ -89,11 +89,9 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
 
  Another way is to let the `Symbol` objects have assumptions on them but enable a lazy accumulation of assumptions. This will run code only when it is needed making things faster. It'll have some limitations too e.g. it won't be able to detect inconsistency in `assume(Q.positive(Symbol('x', negative=True))` where as the previous one will do. Although this method has lesser barrier for implementation, it'll create problem while removing old assumptions in the long run.
 
-3. Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made.
+3. Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. Perhaps, this is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
 
-4. Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. Perhaps, this is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
-
-5. Once both assumption systems are consistent, replacing old assumptions with new assumptions would be just find and replace. Though easy, one should move forward keeping an eye on the performance and make the new assumptions better at places.
+4. Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made.Once both assumption systems are consistent, replacing old assumptions with new assumptions would be just find and replace. Though easy, one should move forward keeping an eye on the performance and make the new assumptions better at places.
 
 ---
 
@@ -104,16 +102,38 @@ From my past experiences I can say that things can change in a very small period
 
 ##### Pre GSoC period
 
-Start working towards merging ref. [8] and work on ways to improve SAT solvers. One experimental idea that I've in my mind is to write done the combination of common facts and then pre-compute the possible results in a different thread at bootp. Later on this can be used to deduce answers a little faster by just checking in the table. As of now, I'm not sure how it'll affect performance of normal routines. I'll post a report very soon.  
+Start working towards merging ref. [8] and work on ways to improve SAT solvers. One experimental idea that I've in my mind is to write done the combination of common facts and then pre-compute the possible results in a different thread at bootp. Later on this can be used to deduce answers a little faster by just checking in the table. As of now, I'm not sure how it'll affect performance of normal routines. I'll post a report very soon.
 
+I would also like to give my idea a try on managing context without using assuming. This can be done by having another name in Symbols say `assump_name` and using this one to store in `global_assumptions` rather than the original one.
+
+For e.g.
+
+```
+>>> # Since there is no x in global_assumptions yet, this will set assump_name to 'x_0' 
+>>> x = Symbol('x', real=True)
+>>> def my_func():
+>>>     x = Symbol('x', positive=True) # This will check global_assumptions for 'x_0', if found it'll set
+>>>                                    # the assump_name to 'x_<next_possible_value>' and have the assumptions
+>>>                                    # in global_assumptions with the same name
+
+```
 ##### Community Bonding Period
 
 As I'm already a SymPy developer I'll not waste time learning basic things about SymPy. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period. In this period I'll start fixing inconsistencies between both assumptions.
 
+##### Week 1, 2, 3
 
-##### Week 1, 2
+In this period I'll mainly focus on improving ref. [8] and get it merged into the master. I'll also try to complete ref. [5].
 
-Work on exec. 1. i.e. enabling new assumptions to read old assumptions.
+##### Week 4, 5, 6
+
+Work on exec. 1. i.e. enabling new assumptions to read old assumptions. I'll start with first method proposed in exec. 2. This includes fixing the blocking cache issues. The target of this period will be to have this one working with full tests and documentation.
+
+##### Week 6, 7, 8
+
+Separate out assumptions from the core and also fix inconsistencies if any.
+
+##### Week 
 
 ---
 
