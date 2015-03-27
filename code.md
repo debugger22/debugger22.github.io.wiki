@@ -61,9 +61,11 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
     >>> ask(Q.integer(n))
     True
     ```
-  This can be done by storing the assumptions in `global_assumptions` so that it becomes available to the new assumptions. 
+  There are multiple ways of doing it. Ref. [10] suggests to do it by storing the assumptions set on `Symbol` in `global_assumptions` so that it becomes available to the new assumptions. But this approach has a blocking issue(ref. [11]). This is important to use weak referencing in order to facilitate garbage collection otherwise it will result in memory leak.
 
-* Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made. 
+ Another way is to let the `Symbol` objects have assumptions on them but enable a lazy accumulation of assumptions. This will run code only when it is needed.
+
+* Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made.
 
 * Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. Perhaps, this is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
 
