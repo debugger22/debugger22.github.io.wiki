@@ -102,6 +102,10 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
 From my past experiences I can say that things can change in a very small period of time. For example, some bug comes up which has to be fixed before anything more can be done. However, I'll propose a tentative timeline for this one too after discussing the plan of execution with my mentor. This, at least, helps in keeping tab on how much you are lagging.
 
 
+##### Pre GSoC period
+
+Start working towards merging ref. [8] and work on ways to improve SAT solvers. One experimental idea that I've in my mind is to write done the combination of common facts and then pre-compute the possible results in a different thread at bootp. Later on this can be used to deduce answers a little faster by just checking in the table. As of now, I'm not sure how it'll affect performance of normal routines. I'll post a report very soon.  
+
 ##### Community Bonding Period
 
 As I'm already a SymPy developer I'll not waste time learning basic things about SymPy. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period. In this period I'll start fixing inconsistencies between both assumptions.
