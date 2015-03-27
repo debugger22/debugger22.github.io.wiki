@@ -53,7 +53,7 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
   Considering the pace at which decisions are taken in open source communities, I'll also be working on other aspects of my project along with this.
 
 
-* Making new assumptions read old assumptions.
+1. Making new assumptions read old assumptions.
 
     For example:
     ```
@@ -63,13 +63,13 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
     ```
   There are multiple ways of doing it. Ref. [10] suggests to do it by storing the assumptions set on `Symbol` in `global_assumptions` so that it becomes available to the new assumptions. But this approach has a blocking issue(ref. [11]). This is important to use weak referencing in order to facilitate garbage collection otherwise it will result in memory leak. This method will make a nontrivial change in the API such as `Symbol('x') == Symbol('x', positive=True)` as mentioned at various places. We can keep it unchanged by checking assumptions on the object in comparison methods.
 
- Another way is to let the `Symbol` objects have assumptions on them but enable a lazy accumulation of assumptions. This will run code only when it is needed making things faster. It'll have some limitations too e.g. it won't be able to detect inconsistency in `assume(Q.positive(Symbol('x', negative=True))` where as the previous one will be able to detect it. Although this method has lesser barrier for implementation, it'll create while completely removing old assumptions in the long run. 
+ Another way is to let the `Symbol` objects have assumptions on them but enable a lazy accumulation of assumptions. This will run code only when it is needed making things faster. It'll have some limitations too e.g. it won't be able to detect inconsistency in `assume(Q.positive(Symbol('x', negative=True))` where as the previous one will do. Although this method has lesser barrier for implementation, it'll create while completely removing old assumptions in the long run. 
 
-* Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made.
+2. Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made.
 
-* Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. Perhaps, this is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
+3. Remove assumptions from the core as much as possible. The downside here is if assumptions stay in the core they add too much overhead in the computation. Perhaps, this is primarily because they are called too many times. I realized this in practice while working on [#9179](https://github.com/sympy/sympy/pull/9179).
 
-* Once both assumption systems are consistent, replacing old assumptions with new assumptions would be just find and replace. Though easy, one should move forward keeping an eye on the performance and make the new assumptions better at places.
+4. Once both assumption systems are consistent, replacing old assumptions with new assumptions would be just find and replace. Though easy, one should move forward keeping an eye on the performance and make the new assumptions better at places.
 
 ---
 
