@@ -104,8 +104,12 @@ From my past experiences I can say that things can change in a very small period
 
 ##### Community Bonding Period
 
-As I'm already a SymPy developer I'll not waste time learning basic things about SymPy. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period.
+As I'm already a SymPy developer I'll not waste time learning basic things about SymPy. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period. In this period I'll start fixing inconsistencies between both assumptions.
 
+
+##### Week 1, 2
+
+Work on exec. 1. i.e. enabling new assumptions to read old assumptions.
 
 ---
 
