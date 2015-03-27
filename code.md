@@ -165,3 +165,5 @@ I've been using git and GitHub for more than two years and I think that I've mas
 [10]. [Add symbol's assumptions to the global_assumptions context](https://github.com/sympy/sympy/pull/7926)
 
 [11]. [Can't use both weakref's & cache](https://github.com/sympy/sympy/issues/8825)
+
+[12]. [Assumptions (wiki)](https://github.com/sympy/sympy/wiki/Assumptions)
