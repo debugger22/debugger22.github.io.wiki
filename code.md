@@ -140,10 +140,10 @@ Separate out assumptions from the core and also fix inconsistencies if any. This
 
 Catch up time.
 
-    * I'll spend this time towards merging unmerged work.
-    * Documenting everything.
-    * Do anything left to kickstart new assumptions.
-    * Writing regression tests and benchmarks.
+* I'll spend this time towards merging unmerged work.
+* Documenting everything.
+* Do anything left to kickstart new assumptions.
+* Writing regression tests and benchmarks.
 
 ---
 
