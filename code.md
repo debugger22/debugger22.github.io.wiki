@@ -105,7 +105,7 @@ Start working towards merging ref. [8] and work on ways to improve SAT solvers. 
 
 I would also like to give my idea a try on managing context without using assuming. This can be done by having another name in Symbols say `assump_name` and using this one to store in `global_assumptions` rather than the original one.
 
-For e.g.
+For example:
 
 ```
 >>> # Since there is no x in global_assumptions yet, this will set
@@ -114,10 +114,10 @@ For e.g.
 >>> def my_func():
 >>>     x = Symbol('x', positive=True)
 >>>     # This will check global_assumptions for 'x_0', if found it'll set
->>>     # the assump_name to 'x_<next_possible_value>' and have the assumptions
->>>     # in global_assumptions with the same name
-
+>>>     # the assump_name to 'x_<next_index>' and have the
+>>>     # assumptions in global_assumptions with the same name.
 ```
+
 ##### Community Bonding Period
 
 As I'm already a SymPy developer I'll not waste time learning basic things about SymPy. I can use this time to start working on my project. The speed might be slow as I'll have exams during this period. In this period I'll start fixing inconsistencies between both assumptions.
@@ -130,15 +130,17 @@ In this period I'll mainly focus on improving ref. [8] and get it merged into th
 
 Work on exec. 1. i.e. enabling new assumptions to read old assumptions. I'll start with first method proposed in exec. 2. This includes fixing the blocking cache issues. The target of this period will be to have this one working with full tests and documentation.
 
-##### Week 6, 7, 8
+##### Week 6, 7, 8, 9
 
 Separate out assumptions from the core and also fix inconsistencies if any.
 
-##### Week 
+##### Week 10
+
+Brush up week. I'll spend this time towards merging unmerged work.
 
 ---
 
-### Background Work and Programming Skills
+### Background and Programming Skills
 
 I am a third year undergraduate student of Information Systems at BITS Pilani, India. I've been contributing to SymPy for over an year and was accepted as a student in GSoC'14. The basic version of my project was shipped in the latest release. It's not fully complete though. I'll try to improve it in future.
 
@@ -182,10 +184,11 @@ I've been using git and GitHub for more than two years and I think that I've mas
 
 ---
 
-
 ### Notes
 
 * Some part of this proposal has been taken directly from [Aaron's post](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) on the mailing list as I agree with them.
+
+* Although not stated in the timeline, I'll be sending pull requests often to make sure that reviewing is easier. This also increases the chance of getting things merged into the master.
 
 * I have no commitment during summer which means I'm free to work completely on my project.
 
