@@ -63,7 +63,7 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
     ```
   There are multiple ways of doing it. Ref. [10] suggests to do it by storing the assumptions set on `Symbol` in `global_assumptions` so that it becomes available to the new assumptions. But this approach has a blocking issue(ref. [11]). This is important to use weak referencing in order to facilitate garbage collection otherwise it will result in memory leak.
 
- Another way is to let the `Symbol` objects have assumptions on them but enable a lazy accumulation of assumptions. This will run code only when it is needed.
+ Another way is to let the `Symbol` objects have assumptions on them but enable a lazy accumulation of assumptions. This will run code only when it is needed making things faster. It'll have some limitations too e.g. it won't be able to detect inconsistency in `assume(Q.positive(Symbol('x', negative=True))` where as the previous one will be able to detect it. Although this method has lesser barrier for implementation, it'll create while completely removing old assumptions in the long run. 
 
 * Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made.
 
