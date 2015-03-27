@@ -132,11 +132,16 @@ Work on exec. 1. i.e. enabling new assumptions to read old assumptions. I'll sta
 
 ##### Week 6, 7, 8, 9
 
-Separate out assumptions from the core and also fix inconsistencies if any.
+Separate out assumptions from the core and also fix inconsistencies if any. This will also include fixing issues listed in issue tracker related to core and assumptions.
 
-##### Week 10
+##### Week 10, 11, 12
 
-Brush up week. I'll spend this time towards merging unmerged work.
+Catch up time.
+
+    * I'll spend this time towards merging unmerged work.
+    * Documenting everything.
+    * Do anything left to kickstart new assumptions.
+    * Writing regression tests and benchmarks.
 
 ---
 
