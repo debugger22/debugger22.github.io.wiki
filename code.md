@@ -65,7 +65,6 @@ Wall time: 85.8 ms
 To overcome this, Aaron suggested a tiered handler system. Handlers are fast but they do not provide provide features like testing inconsistencies by using know facts which SAT solvers do. We should have a system which should start from handlers and eventually go to SAT solver till it finds the answer. You can read ref. [1] to know more about why handlers are not sufficient.
 
 
-
 ---
 
 ### Execution
@@ -109,12 +108,14 @@ I would also like to give my idea a try on managing context without using assumi
 For e.g.
 
 ```
->>> # Since there is no x in global_assumptions yet, this will set assump_name to 'x_0' 
+>>> # Since there is no x in global_assumptions yet, this will set
+>>> # assump_name to 'x_0' 
 >>> x = Symbol('x', real=True)
 >>> def my_func():
->>>     x = Symbol('x', positive=True) # This will check global_assumptions for 'x_0', if found it'll set
->>>                                    # the assump_name to 'x_<next_possible_value>' and have the assumptions
->>>                                    # in global_assumptions with the same name
+>>>     x = Symbol('x', positive=True)
+>>>     # This will check global_assumptions for 'x_0', if found it'll set
+>>>     # the assump_name to 'x_<next_possible_value>' and have the assumptions
+>>>     # in global_assumptions with the same name
 
 ```
 ##### Community Bonding Period
