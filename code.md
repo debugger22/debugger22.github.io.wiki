@@ -101,7 +101,9 @@ From my past experiences I can say that things can change in a very small period
 
 ##### Pre GSoC period
 
-Start working towards merging ref. [8] and work on ways to improve SAT solvers. One experimental idea that I've in my mind is to write done the combination of common facts and then pre-compute the possible results in a different thread at bootp. Later on this can be used to deduce answers a little faster by just checking in the table. As of now, I'm not sure how it'll affect performance of normal routines. I'll post a report very soon.
+Start working towards merging ref. [8] and work on ways to improve SAT solvers.
+
+Start working on am experimental idea to write done the combinations of common facts and then pre-compute the possible results in a different thread at bootp. Later on, this can be used to deduce answers a little faster by just checking in the table. As of now, I'm not sure how it'll affect performance of normal routines. I'll post a report very soon. This is similar to caching except that cache system replaces old/unused stuff in the memory.
 
 I would also like to give my idea a try on managing context without using assuming. This can be done by having another name in Symbols say `assump_name` and using this one to store in `global_assumptions` rather than the original one.
 
