@@ -40,6 +40,28 @@ I saw this project on ideas page and I find it necessary and challenging. I also
 
 After reading a bit about various implementations of new assumptions, it's evident that the handler system won't scale. ATM, it's best to go with `sathandlers` ref. [8]. One major drawback with `satask` is that this implementation is slow.
 
+Here's the comparison of three implementations:
+
+```
+Old assumptions:
+
+In [1]: time Symbol('x', positive=False, real=True).is_negative
+CPU times: user 160 µs, sys: 9 µs, total: 169 µs
+Wall time: 176 µs
+
+New assumptions:
+
+In [5]: time ask(Q.negative(x), ~Q.positive(x) & Q.real(x))
+CPU times: user 42.1 ms, sys: 4.01 ms, total: 46.1 ms
+Wall time: 47.7 ms
+
+satask (asmeurer/sympy:newassump):
+
+In [4]: time satask(Q.negative(x), ~Q.positive(x) & Q.real(x))
+CPU times: user 86.9 ms, sys: 1.96 ms, total: 88.9 ms
+Wall time: 87.8 ms
+```
+
 To overcome this, Aaron suggested a tiered handler system. Handlers are fast but they do not provide provide features like testing inconsistencies by using know facts which SAT solvers do. We should have a system which should start from handlers and eventually go to SAT solver till it finds the answer. You can read ref. [1] to know more about why handlers are not sufficient.
 
 
