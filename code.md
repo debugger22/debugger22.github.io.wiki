@@ -15,13 +15,12 @@
 
 * **Name**: Sudhanshu Mishra
 * **Email**: mrsud94@gmail.com
-
-**University**: BITS Pilani, India<br/>
-**Gitter/IRC**: debugger22<br/>
-**GitHub**: [debugger22](http://github.com/debugger22)<br/>
-**Blog**: http://blog.sudhanshumishra.in<br/>
-**Timezone**: IST (UTC +5:30)<br/>
-**RSS Feed**: http://blog.sudhanshumishra.in/feeds/posts/default/-/sympy<br/>
+* **University**: BITS Pilani, India
+* **Gitter/IRC**: debugger22
+* **GitHub**: [debugger22](http://github.com/debugger22)
+* **Blog**: http://blog.sudhanshumishra.in
+* **Timezone**: IST (UTC +5:30)
+* **RSS Feed**: http://blog.sudhanshumishra.in/feeds/posts/default/-/sympy
 
 ---
 
@@ -39,9 +38,9 @@ I saw this project on ideas page and I find it necessary and challenging. I also
 
 [Here's](https://groups.google.com/forum/#!topic/sympy/PHR136kdxc4) the link to the topic on mailing list.
 
-After reading a bit about various implementations of new assumptions, it's evident that the handler system won't scale. ATM, it's best to go with `sathandlers`(#2508). One major drawback with `satask` is that this implementation is slow and it has to be modified.
+After reading a bit about various implementations of new assumptions, it's evident that the handler system won't scale. ATM, it's best to go with `sathandlers` ref. [8]. One major drawback with `satask` is that this implementation is slow.
 
-To overcome this, Aaron suggested a tiered handler system. Handlers are fast but on the other hand SAT solvers are powerful but unfortunately slow. We should have a system which should start from handlers and eventually go to SAT solver till it finds the answer. You can read ref. [1] to know more about why handlers are not sufficient.
+To overcome this, Aaron suggested a tiered handler system. Handlers are fast but they do not provide provide features like testing inconsistencies by using know facts which SAT solvers do. We should have a system which should start from handlers and eventually go to SAT solver till it finds the answer. You can read ref. [1] to know more about why handlers are not sufficient.
 
 ---
 
@@ -62,7 +61,7 @@ To overcome this, Aaron suggested a tiered handler system. Handlers are fast but
     >>> ask(Q.integer(n))
     True
     ```
-  This can be done by storing the assumptions in `global_assumptions` so that it becomes available to the new assumptions.
+  This can be done by storing the assumptions in `global_assumptions` so that it becomes available to the new assumptions. 
 
 * Making API of old assumptions call new assumptions internally. The target would be to achieve minimum ripple effect throughout the codebase as the changes are made. 
 
@@ -158,3 +157,7 @@ I've been using git and GitHub for more than two years and I think that I've mas
 [8]. [Proof of concept for the new assumptions](https://github.com/sympy/sympy/pull/2508)
 
 [9]. [Proof of concept: new assumptions check old assumptions for Symbol](https://github.com/sympy/sympy/pull/7925)
+
+[10]. [Add symbol's assumptions to the global_assumptions context](https://github.com/sympy/sympy/pull/7926)
+
+[11]. [Can't use both weakref's & cache](https://github.com/sympy/sympy/issues/8825)
