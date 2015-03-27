@@ -45,21 +45,21 @@ Here's the comparison of three implementations:
 ```
 Old assumptions:
 
-In [1]: time Symbol('x', positive=False, real=True).is_negative
-CPU times: user 160 µs, sys: 9 µs, total: 169 µs
-Wall time: 176 µs
+In [3]: time Symbol('x', positive=False, real=True).is_negative
+CPU times: user 0 ns, sys: 0 ns, total: 0 ns
+Wall time: 184 µs
 
 New assumptions:
 
-In [5]: time ask(Q.negative(x), ~Q.positive(x) & Q.real(x))
-CPU times: user 42.1 ms, sys: 4.01 ms, total: 46.1 ms
-Wall time: 47.7 ms
+In [4]: time ask(Q.negative(x), ~Q.positive(x) & Q.real(x))
+CPU times: user 24 ms, sys: 4 ms, total: 28 ms
+Wall time: 26.9 ms
 
 satask (asmeurer/sympy:newassump):
 
-In [4]: time satask(Q.negative(x), ~Q.positive(x) & Q.real(x))
-CPU times: user 86.9 ms, sys: 1.96 ms, total: 88.9 ms
-Wall time: 87.8 ms
+In [3]: time satask(Q.negative(x), ~Q.positive(x) & Q.real(x))
+CPU times: user 32 ms, sys: 0 ns, total: 32 ms
+Wall time: 85.8 ms
 ```
 
 To overcome this, Aaron suggested a tiered handler system. Handlers are fast but they do not provide provide features like testing inconsistencies by using know facts which SAT solvers do. We should have a system which should start from handlers and eventually go to SAT solver till it finds the answer. You can read ref. [1] to know more about why handlers are not sufficient.
