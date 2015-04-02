@@ -1,20 +1,23 @@
-```python
-url(r'^$', 'ccbooking.views.home', name='home'),
-url(r'^accounts/login/$', 'ccbooking.views.login_page', name='login_page'),
-url(r'^accounts/login/(\w+)/$', 'ccbooking.views.login_page', name='login_page'),
-url(r'^authenticate/$', 'ccbooking.views.authenticate_function', name='authenticate'),
-url(r'^accounts/logout/$', 'ccbooking.views.logout_function', name='logout'),
-url(r'^audi/new/$', 'audi.views.new', name='audi_new'),
-url(r'^audi/checkavailability/$', 'audi.views.check_availability', name='check_availability'),
-url(r'^audi/validate/availability/$', 'audi.views.validate_availability', name='validate_availability'),
-url(r'^audi/submit/$', 'audi.views.submit_request', name='submit_request'),
-url(r'^audi/request/successful/', 'audi.views.request_successful', name='request_successful'),
-url(r'^audi/history/$', 'audi.views.booking_history', name='booking_history'),
-url(r'^audi/cancel/(\d+)/$', 'audi.views.cancel_request', name='cancel_request'),
-url(r'^audi/review/$', 'audi.views.review', name='review'),
-url(r'^audi/admin/accept/(\d+)/$', 'audi.views.accept', name='accept'),
-url(r'^audi/admin/reject/(\d+)/$', 'audi.views.reject', name='reject'),
-url(r'^audi/confirmation/\w+/\w+/$', 'audi.views.submit_request', name='submit_request'),
-url(r'^cclab/', 'cclab.views.home', name='cclab_home'),
-url(r'^admin/', include(admin.site.urls)),
-```
+@login_required
+def booking_history(request):
+    user = request.user
+    today = datetime.datetime.now().date()
+    bookings = BookingRequest.objects.filter(user_id=user.username).order_by('-id')
+    for i in range(len(bookings)):
+        if bookings[i].is_accepted:
+            setattr(bookings[i], 'status', 'Confirmed')
+        else:
+            setattr(bookings[i], 'status', 'Pending')
+        dates = bookings[i].dates.all().order_by("-date")
+        setattr(bookings[i], 'timings', dates)
+        if(dates[0].date < today or bookings[i].cancelled):
+            setattr(bookings[i], 'cancellable', False)
+        else:
+            setattr(bookings[i], 'cancellable', True)
+
+    template_dict = {
+                    'is_admin': user.is_staff,
+                    'username': user.username,
+                    'bookings': bookings
+                }
+    return render(request, 'audi_history.html', template_dict)
