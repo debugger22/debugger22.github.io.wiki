@@ -1,32 +1,20 @@
 ```python
-class DateTime(models.Model):
-    date = models.DateField()
-    start_time = models.TimeField()
-    end_time = models.TimeField()
-
-    def __str__(self):
-        return str(self.date) + " From " + str(self.start_time) + " to " + str(self.end_time)
-```
-
-
-```python
-class BookingRequest(models.Model):
-    user_id = models.CharField(max_length=25)
-    time_of_request = models.DateTimeField(auto_now_add=True, blank=True, null=True)
-    dates = models.ManyToManyField(DateTime, related_name="date-time")
-    ac_required = models.NullBooleanField(default=None, blank=True, null=True)
-    projector_required = models.NullBooleanField(default=None, blank=True, null=True)
-    pa_required = models.NullBooleanField(default=None, blank=True, null=True)
-    purpose = models.CharField(max_length=200)
-    csa_confirmed = models.NullBooleanField(default=None, blank=True, null=True)
-    backstage_confirmed = models.NullBooleanField(default=None, blank=True, null=True)
-    swd_incharge_confirmed = models.NullBooleanField(default=None, blank=True, null=True)
-    audi_incharge_confirmed = models.NullBooleanField(default=None, blank=True, null=True)
-    asset_manager_confirmed = models.NullBooleanField(default=None, blank=True, null=True)
-    uuid_csa = models.CharField(max_length=40)
-    uuid_backstage = models.CharField(max_length=40)
-    uuid_swd = models.CharField(max_length=40)
-    uuid_audi = models.CharField(max_length=40)
-    uuid_asset = models.CharField(max_length=40)
-    cancelled = models.BooleanField(default=False)
+    url(r'^$', 'ccbooking.views.home', name='home'),
+    url(r'^accounts/login/$', 'ccbooking.views.login_page', name='login_page'),
+    url(r'^accounts/login/(\w+)/$', 'ccbooking.views.login_page', name='login_page'),
+    url(r'^authenticate/$', 'ccbooking.views.authenticate_function', name='authenticate'),
+    url(r'^accounts/logout/$', 'ccbooking.views.logout_function', name='logout'),
+    url(r'^audi/new/$', 'audi.views.new', name='audi_new'),
+    url(r'^audi/checkavailability/$', 'audi.views.check_availability', name='check_availability'),
+    url(r'^audi/validate/availability/$', 'audi.views.validate_availability', name='validate_availability'),
+    url(r'^audi/submit/$', 'audi.views.submit_request', name='submit_request'),
+    url(r'^audi/request/successful/', 'audi.views.request_successful', name='request_successful'),
+    url(r'^audi/history/$', 'audi.views.booking_history', name='booking_history'),
+    url(r'^audi/cancel/(\d+)/$', 'audi.views.cancel_request', name='cancel_request'),
+    url(r'^audi/review/$', 'audi.views.review', name='review'),
+    url(r'^audi/admin/accept/(\d+)/$', 'audi.views.accept', name='accept'),
+    url(r'^audi/admin/reject/(\d+)/$', 'audi.views.reject', name='reject'),
+    url(r'^audi/confirmation/\w+/\w+/$', 'audi.views.submit_request', name='submit_request'),
+    url(r'^cclab/', 'cclab.views.home', name='cclab_home'),
+    url(r'^admin/', include(admin.site.urls)),
 ```
