@@ -1,3 +1,4 @@
+```python
 @login_required
 def booking_history(request):
     user = request.user
@@ -21,3 +22,4 @@ def booking_history(request):
                     'bookings': bookings
                 }
     return render(request, 'audi_history.html', template_dict)
+```
